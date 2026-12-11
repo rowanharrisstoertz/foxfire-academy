@@ -4,6 +4,7 @@ project:
 
 website:
   title: "foxfire-academy"
+  favicon: images/foxfire-crest.jpg
   navbar:
     left:
       - href: index.qmd
@@ -13,8 +14,7 @@ website:
       - sidebar:courses
     background: primary
     search: true
-    logo: foxfire-crest.jpg
-    favicon: images/foxfire-crest.jpg
+    logo: images/foxfire-crest.jpg
   
   sidebar:
   - id: courses
