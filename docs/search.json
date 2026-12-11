@@ -7,59 +7,39 @@
     "text": "Check back each week for the Foxfire cafeteria menu!\n\n\n\n\n\n\n\n\n\nWeekday\nMorning snack\nLunch\nDessert\n\n\n\n\nMonday\nBlitzenberry muffins\nCarnissa root wraps\nButterblasts\n\n\nTuesday\nSliced tangourds\nPorcaroot pie\nPudding puffs\n\n\nWednesday\nSweetberry swirls\nMashed carnissa root with umber leaves\nCustard bursts\n\n\nThursday\nSliced clarifava\nFried brattails\nRipplefluffs\n\n\nFriday\nToasted ripplenuts\nPuffroot fritters\nMallowmelt\n\n\n\nLushberry juice and cinnacreme are available daily."
   },
   {
-    "objectID": "levels/unicorn.html",
-    "href": "levels/unicorn.html",
-    "title": "Level Eight",
+    "objectID": "levels/yeti.html",
+    "href": "levels/yeti.html",
+    "title": "Level 6",
     "section": "",
-    "text": "Level Eight prodigies at Foxfire are represented by a Unicorn mascot. As the second of the Elite levels at Foxfire, Level Seven is open only to those who have completed Level Seven. The curriculum is intended to encourage prodigies to endeavor to become noble and gentle, and serves as a stepping-stone into the Nobility. Level Eight classes are located in the Silver Tower of the Elite Towers, and the uniform is silver."
+    "text": "Level Six prodigies at Foxfire are represented by a Yeti mascot. The curriculum is intended to encourage prodigies to endeavor to become earnest and fearless. Level Six classes are located in the Diamond Wing, and the uniform is white."
   },
   {
-    "objectID": "levels/mastodon.html",
-    "href": "levels/mastodon.html",
-    "title": "Level Three",
+    "objectID": "levels/tiger.html",
+    "href": "levels/tiger.html",
+    "title": "Level 5",
     "section": "",
-    "text": "Level Three prodigies at Foxfire are represented by a Mastodon mascot. The curriculum is intended to encourage prodigies to endeavor to become clever and cooperative. Level Three classes are located in the Amber Wing, and the uniform is dark orange."
+    "text": "Level Five prodigies at Foxfire are represented by a Saber-Tooth Tiger mascot. The curriculum is intended to encourage prodigies to endeavor to become bold and calculating. Level Five classes are located in the Ruby Wing, and the uniform is red."
   },
   {
-    "objectID": "levels/gremlin.html",
-    "href": "levels/gremlin.html",
-    "title": "Level One",
+    "objectID": "levels/halcyon.html",
+    "href": "levels/halcyon.html",
+    "title": "Level 2",
     "section": "",
-    "text": "Level One prodigies at Foxfire are represented by a Gremlin mascot. The curriculum is intended to encourage prodigies to endeavor to become curious and capable. Level One classes are located in the Onyx Wing, and the uniform is black."
+    "text": "Level Two prodigies at Foxfire are represented by a Halcyon mascot. The curriculum is intended to encourage prodigies to endeavor to become calm and steadfast. Level Two classes are located in the Sapphire Wing, and the uniform is bright blue."
   },
   {
-    "objectID": "levels/dragon.html",
-    "href": "levels/dragon.html",
-    "title": "Level Four",
+    "objectID": "levels/flaredon.html",
+    "href": "levels/flaredon.html",
+    "title": "Level 7",
     "section": "",
-    "text": "Level Four prodigies at Foxfire are represented by a Dragon mascot. The curriculum is intended to encourage prodigies to endeavor to become adaptable and cunning. Level Four classes are located in the Emerald Wing, and the uniform is green."
+    "text": "Level Seven prodigies at Foxfire are represented by a Flaredon mascot. As the first of the Elite levels at Foxfire, Level Seven is open only to those who have completed the first six levels of Foxfire and manifested an ability. The curriculum is intended to encourage prodigies to endeavor to become resolute and enduring, and serves as a first stepping-stone into the Nobility. Level Seven classes are located in the Gold Tower of the Elite Towers, and the uniform is gold."
   },
   {
-    "objectID": "courses/elementalism.html",
-    "href": "courses/elementalism.html",
-    "title": "Elementalism",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Foxfire Academy",
     "section": "",
-    "text": "Harness the power of the elements and learn to properly store and contain them. Through careful instruction and hands-on training, prodigies will discover how to bottle everything from a gentle breeze to a bolt of lightning.\n\n\n\n\n\n\nImportant\n\n\n\nPlease note that Foxfire Academy accepts no responsibility for any injuries, property damage, singed eyebrows, electrocution, burns, or other mishaps resulting from participation in Elementalism.",
-    "crumbs": [
-      "Elementalism"
-    ]
-  },
-  {
-    "objectID": "courses/elementalism.html#about",
-    "href": "courses/elementalism.html#about",
-    "title": "Elementalism",
-    "section": "",
-    "text": "Harness the power of the elements and learn to properly store and contain them. Through careful instruction and hands-on training, prodigies will discover how to bottle everything from a gentle breeze to a bolt of lightning.\n\n\n\n\n\n\nImportant\n\n\n\nPlease note that Foxfire Academy accepts no responsibility for any injuries, property damage, singed eyebrows, electrocution, burns, or other mishaps resulting from participation in Elementalism.",
-    "crumbs": [
-      "Elementalism"
-    ]
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "All wish to attend. Only the most talented are chosen.\nFor millennia, Foxfire Academy has been shaping young elves of great talent and promise. Foxfire is the Lost Cities’ most prestigious academy, and countless generations of elves have walked through our doors to join the ranks of the elvin nobility.\nThe academy is named after the rare bioluminescence found in otherwise dark, lonely places—and as such, Foxfire prodigies are expected to be a bright, welcome glow in an often-darkened world.\n\n\n\n\n\n\nImportant\n\n\n\nPlease note that the gulons released in the school block have not yet been captured. Foxfire will remain closed until the school is confirmed to be free of the creatures. Rest assured that any prodigies found to be connected to this incident will be punished to the full extent of Foxfire’s capabilities."
   },
   {
     "objectID": "courses/alchemy.html",
@@ -82,38 +62,58 @@
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Foxfire Academy",
+    "objectID": "courses/elementalism.html",
+    "href": "courses/elementalism.html",
+    "title": "Elementalism",
     "section": "",
-    "text": "All wish to attend. Only the most talented are chosen.\nFor millennia, Foxfire Academy has been shaping young elves of great talent and promise. Foxfire is the Lost Cities’ most prestigious academy, and countless generations of elves have walked through our doors to join the ranks of the elvin nobility.\nThe academy is named after the rare bioluminescence found in otherwise dark, lonely places—and as such, Foxfire prodigies are expected to be a bright, welcome glow in an often-darkened world.\n\n\n\n\n\n\nImportant\n\n\n\nPlease note that the gulons released in the school block have not yet been captured. Foxfire will remain closed until the school is confirmed to be free of the creatures. Rest assured that any prodigies found to be connected to this incident will be punished to the full extent of Foxfire’s capabilities."
+    "text": "Harness the power of the elements and learn to properly store and contain them. Through careful instruction and hands-on training, prodigies will discover how to bottle everything from a gentle breeze to a bolt of lightning.\n\n\n\n\n\n\nImportant\n\n\n\nPlease note that Foxfire Academy accepts no responsibility for any injuries, property damage, singed eyebrows, electrocution, burns, or other mishaps resulting from participation in Elementalism.",
+    "crumbs": [
+      "Elementalism"
+    ]
   },
   {
-    "objectID": "levels/flaredon.html",
-    "href": "levels/flaredon.html",
-    "title": "Level Seven",
+    "objectID": "courses/elementalism.html#about",
+    "href": "courses/elementalism.html#about",
+    "title": "Elementalism",
     "section": "",
-    "text": "Level Seven prodigies at Foxfire are represented by a Flaredon mascot. As the first of the Elite levels at Foxfire, Level Seven is open only to those who have completed the first six levels of Foxfire and manifested an ability. The curriculum is intended to encourage prodigies to endeavor to become resolute and enduring, and serves as a first stepping-stone into the Nobility. Level Seven classes are located in the Gold Tower of the Elite Towers, and the uniform is gold."
+    "text": "Harness the power of the elements and learn to properly store and contain them. Through careful instruction and hands-on training, prodigies will discover how to bottle everything from a gentle breeze to a bolt of lightning.\n\n\n\n\n\n\nImportant\n\n\n\nPlease note that Foxfire Academy accepts no responsibility for any injuries, property damage, singed eyebrows, electrocution, burns, or other mishaps resulting from participation in Elementalism.",
+    "crumbs": [
+      "Elementalism"
+    ]
   },
   {
-    "objectID": "levels/halcyon.html",
-    "href": "levels/halcyon.html",
-    "title": "Level Two",
+    "objectID": "levels/dragon.html",
+    "href": "levels/dragon.html",
+    "title": "Level 4",
     "section": "",
-    "text": "Level Two prodigies at Foxfire are represented by a Halcyon mascot. The curriculum is intended to encourage prodigies to endeavor to become calm and steadfast. Level Two classes are located in the Sapphire Wing, and the uniform is bright blue."
+    "text": "Level Four prodigies at Foxfire are represented by a Dragon mascot. The curriculum is intended to encourage prodigies to endeavor to become adaptable and cunning. Level Four classes are located in the Emerald Wing, and the uniform is green."
   },
   {
-    "objectID": "levels/tiger.html",
-    "href": "levels/tiger.html",
-    "title": "Level Five",
+    "objectID": "levels/gremlin.html",
+    "href": "levels/gremlin.html",
+    "title": "Level 1",
     "section": "",
-    "text": "Level Five prodigies at Foxfire are represented by a Saber-Tooth Tiger mascot. The curriculum is intended to encourage prodigies to endeavor to become bold and calculating. Level Five classes are located in the Ruby Wing, and the uniform is red."
+    "text": "Level One prodigies at Foxfire are represented by a Gremlin mascot. The curriculum is intended to encourage prodigies to endeavor to become curious and capable. Level One classes are located in the Onyx Wing, and the uniform is black."
   },
   {
-    "objectID": "levels/yeti.html",
-    "href": "levels/yeti.html",
-    "title": "Level Six",
+    "objectID": "levels/mastodon.html",
+    "href": "levels/mastodon.html",
+    "title": "Level 3",
     "section": "",
-    "text": "Level Six prodigies at Foxfire are represented by a Yeti mascot. The curriculum is intended to encourage prodigies to endeavor to become earnest and fearless. Level Six classes are located in the Diamond Wing, and the uniform is white."
+    "text": "Level Three prodigies at Foxfire are represented by a Mastodon mascot. The curriculum is intended to encourage prodigies to endeavor to become clever and cooperative. Level Three classes are located in the Amber Wing, and the uniform is dark orange."
+  },
+  {
+    "objectID": "levels/unicorn.html",
+    "href": "levels/unicorn.html",
+    "title": "Level 8",
+    "section": "",
+    "text": "Level Eight prodigies at Foxfire are represented by a Unicorn mascot. As the second of the Elite levels at Foxfire, Level Seven is open only to those who have completed Level Seven. The curriculum is intended to encourage prodigies to endeavor to become noble and gentle, and serves as a stepping-stone into the Nobility. Level Eight classes are located in the Silver Tower of the Elite Towers, and the uniform is silver."
+  },
+  {
+    "objectID": "levels.html",
+    "href": "levels.html",
+    "title": "Levels",
+    "section": "",
+    "text": "Level 1\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLevel 2\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLevel 3\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLevel 4\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLevel 5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLevel 6\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLevel 7\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLevel 8\n\n\n\n\n\n\n\nNo matching items"
   }
 ]

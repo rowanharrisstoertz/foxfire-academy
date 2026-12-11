@@ -1,5 +1,5 @@
 ---
-title: Level One
+title: Level 1
 image: ../images/gremlin.webp
 about:
   template: solana

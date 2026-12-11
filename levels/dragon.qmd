@@ -1,5 +1,5 @@
 ---
-title: Level Four
+title: Level 4
 image: ../images/dragon.webp
 about:
   template: solana

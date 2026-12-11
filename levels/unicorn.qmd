@@ -1,5 +1,5 @@
 ---
-title: Level Eight
+title: Level 8
 image: ../images/foxfire-crest.jpg
 about:
   template: solana

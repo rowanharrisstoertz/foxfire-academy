@@ -1,0 +1,9 @@
+---
+title: "Levels"
+format: html
+listing:
+  contents: levels
+  type: default
+  fields: [image, title]
+---
+

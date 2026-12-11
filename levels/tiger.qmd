@@ -1,5 +1,5 @@
 ---
-title: Level Five
+title: Level 5
 image: ../images/tiger.webp
 about:
   template: solana

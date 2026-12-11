@@ -1,5 +1,5 @@
 ---
-title: Level Three
+title: Level 3
 image: ../images/mastodon.webp
 about:
   template: solana
