@@ -1,6 +1,6 @@
 ---
 title: Level 8
-image: ../images/foxfire-crest.jpg
+image: ../images/unicorn.webp
 about:
   template: solana
 format: html
