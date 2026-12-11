@@ -1,0 +1,10 @@
+---
+title: Multispeciesial studies
+image: ../images/ogres.webp
+about:
+  template: trestles
+---
+
+## About
+
+Prodigies discover the fascinating cultures and histories behind the intelligent creatures that share our planet, including ogres, gnomes, trolls, dwarves, and goblins. Humans shall be excluded from the discussion, in light of their betrayal. 

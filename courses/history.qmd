@@ -1,0 +1,10 @@
+---
+title: Elvin history
+image: ../images/atlantis.jpeg
+about:
+  template: trestles
+---
+
+## About
+
+Learn the true history of the Lost Cities, from Ancient times up to the present day, including the establishment of the Intelligent Creature Treaties, the Human Betrayal, the sinking of Atlantis, and the development of the Matchmaking system. 

@@ -25,6 +25,8 @@ website:
     contents: 
      - courses/alchemy.qmd
      - courses/elementalism.qmd
+     - courses/multispeciesial.qmd
+     - courses/history.qmd
 
 format:
   html:
