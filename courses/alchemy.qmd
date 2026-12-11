@@ -4,3 +4,7 @@ image: ../images/alchemy.jpg
 about:
   template: trestles
 ---
+
+## About
+
+Learn the power of transmutation and purification through hands-on training in special laboratories. Essential skills include: elixir-making, poultice-crafting, and the careful conversion of all manner of metals into gold. 

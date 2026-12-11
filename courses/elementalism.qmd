@@ -4,3 +4,11 @@ image: ../images/elementalism.jpg
 about:
   template: trestles
 ---
+
+## About
+
+Harness the power of the elements and learn to properly store and contain them. Through careful instruction and hands-on training, prodigies will discover how to bottle everything from a gentle breeze to a bolt of lightning.
+
+::: {.callout-important}
+Please note that Foxfire Academy accepts no responsibility for any injuries, property damage, singed eyebrows, electrocution, burns, or other mishaps resulting from participation in Elementalism. 
+:::
