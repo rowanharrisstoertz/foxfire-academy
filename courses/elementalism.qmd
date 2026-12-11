@@ -1,6 +1,6 @@
 ---
 title: Elementalism
-image: images/elementalism.jpg
+image: ../images/elementalism.jpg
 about:
   template: trestles
 ---

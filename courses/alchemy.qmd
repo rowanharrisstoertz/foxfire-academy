@@ -1,6 +1,6 @@
 ---
 title: Alchemy
-image: images/alchemy.jpg
+image: ../images/alchemy.jpg
 about:
   template: trestles
 ---
