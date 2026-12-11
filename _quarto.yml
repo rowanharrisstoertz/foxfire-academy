@@ -9,7 +9,10 @@ website:
       - href: index.qmd
         text: Home
       - about.qmd
-
+    background: primary
+    search: true
+    logo: <yourlogo>.png
+  favicon: images/foxfire-logo.jpg
 format:
   html:
     theme:
