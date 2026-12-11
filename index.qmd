@@ -1,10 +1,11 @@
 ---
-title: "foxfire-academy"
+title: "Foxfire Academy"
+about:
+  template: jolla
+  image: images/foxfire-crest.jpg
 ---
 
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+All wish to attend. Only the most talented are chosen.
 
 ```{r}
 1 + 1
