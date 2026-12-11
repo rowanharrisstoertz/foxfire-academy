@@ -29,8 +29,8 @@ website:
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      - lux
+      - custom.scss
     css: styles.css
     toc: true
 
