@@ -13,8 +13,8 @@ website:
       - sidebar:courses
     background: primary
     search: true
-    logo: <yourlogo>.png
-    favicon: images/foxfire-logo.jpg
+    logo: foxfire-crest.jpg
+    favicon: images/foxfire-crest.jpg
   
   sidebar:
   - id: courses
