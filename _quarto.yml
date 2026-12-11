@@ -21,9 +21,9 @@ website:
     style: "docked"
     background: light
     collapse-level: 2
-      contents: 
-        - courses/alchemy.qmd
-        - courses/elementalism.qmd
+    contents: 
+     - courses/alchemy.qmd
+     - courses/elementalism.qmd
 
 format:
   html:
