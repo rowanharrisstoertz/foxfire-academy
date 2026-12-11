@@ -9,10 +9,22 @@ website:
       - href: index.qmd
         text: Home
       - about.qmd
+      - sidebar:courses
     background: primary
     search: true
     logo: <yourlogo>.png
   favicon: images/foxfire-logo.jpg
+  
+  sidebar:
+  - id: courses
+    title: "Courses"
+    style: "docked"
+    background: light
+  collapse-level: 2
+      contents: 
+        - courses/alchemy.qmd
+        - courses/elementalism.qmd
+
 format:
   html:
     theme:

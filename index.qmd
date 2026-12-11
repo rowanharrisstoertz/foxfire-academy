@@ -6,7 +6,3 @@ about:
 ---
 
 All wish to attend. Only the most talented are chosen.
-
-```{r}
-1 + 1
-```
