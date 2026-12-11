@@ -5,4 +5,12 @@ about:
   image: images/foxfire-crest.jpg
 ---
 
-All wish to attend. Only the most talented are chosen.
+**All wish to attend. Only the most talented are chosen.**
+
+For millennia, Foxfire Academy has been shaping young elves of great talent and promise. Foxfire is the Lost Cities' most prestigious academy, and countless generations of elves have walked through our doors to join the ranks of the elvin nobility. 
+
+The academy is named after the rare bioluminescence found in otherwise dark, lonely places—and as such, Foxfire prodigies are expected to be a bright, welcome glow in an often-darkened world. 
+
+::: {.callout-important}
+Please note that the gulons released in the school block have not yet been captured. Foxfire will remain closed until the school is confirmed to be free of the creatures. Rest assured that any prodigies found to be connected to this incident will be punished to the full extent of Foxfire's capabilities.
+:::
