@@ -1,0 +1,16 @@
+---
+title: "Weekly Menu"
+format: html
+---
+
+Check back each week for the Foxfire cafeteria menu!
+
+| Weekday | Morning snack | Lunch | Dessert |
+|----|----|----|----|
+| Monday | Blitzenberry muffins | Carnissa root wraps | Butterblasts |
+| Tuesday | Sliced tangourds | Porcaroot pie | Pudding puffs |
+| Wednesday | Sweetberry swirls | Mashed carnissa root with umber leaves | Custard bursts |
+| Thursday | Sliced clarifava | Fried brattails | Ripplefluffs |
+| Friday | Toasted ripplenuts | Puffroot fritters | Mallowmelt |
+
+Lushberry juice and cinnacreme are available daily.

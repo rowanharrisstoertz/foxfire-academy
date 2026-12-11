@@ -9,11 +9,12 @@ website:
       - href: index.qmd
         text: Home
       - about.qmd
+      - menu.qmd
       - sidebar:courses
     background: primary
     search: true
     logo: <yourlogo>.png
-  favicon: images/foxfire-logo.jpg
+    favicon: images/foxfire-logo.jpg
   
   sidebar:
   - id: courses

@@ -1,10 +1,10 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Foxfire Academy",
+    "objectID": "menu.html",
+    "href": "menu.html",
+    "title": "Weekly Menu",
     "section": "",
-    "text": "All wish to attend. Only the most talented are chosen."
+    "text": "Check back each week for the Foxfire cafeteria menu!\n\n\n\n\n\n\n\n\n\nWeekday\nMorning snack\nLunch\nDessert\n\n\n\n\nMonday\nBlitzenberry muffins\nCarnissa root wraps\nButterblasts\n\n\nTuesday\nSliced tangourds\nPorcaroot pie\nPudding puffs\n\n\nWednesday\nSweetberry swirls\nMashed carnissa root with umber leaves\nCustard bursts\n\n\nThursday\nSliced clarifava\nFried brattails\nRipplefluffs\n\n\nFriday\nToasted ripplenuts\nPuffroot fritters\nMallowmelt\n\n\n\nLushberry juice and cinnacreme are available daily."
   },
   {
     "objectID": "about.html",
@@ -12,5 +12,12 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Foxfire Academy",
+    "section": "",
+    "text": "All wish to attend. Only the most talented are chosen."
   }
 ]
