@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "foxfire-academy"
+  title: "Foxfire Academy"
   favicon: images/foxfire-crest.jpg
   navbar:
     left:
