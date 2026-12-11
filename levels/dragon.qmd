@@ -1,0 +1,9 @@
+---
+title: Level Four
+image: ../images/dragon.webp
+about:
+  template: solana
+format: html
+---
+
+Level Four prodigies at Foxfire are represented by a Dragon mascot. The curriculum is intended to encourage prodigies to endeavor to become adaptable and cunning. Level Four classes are located in the Emerald Wing, and the uniform is green. 

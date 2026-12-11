@@ -1,0 +1,9 @@
+---
+title: Level Two
+image: ../images/halcyon.webp
+about:
+  template: solana
+format: html
+---
+
+Level Two prodigies at Foxfire are represented by a Halcyon mascot. The curriculum is intended to encourage prodigies to endeavor to become calm and steadfast. Level Two classes are located in the Sapphire Wing, and the uniform is bright blue. 

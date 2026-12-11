@@ -1,0 +1,9 @@
+---
+title: Level Six
+image: ../images/yeti.webp
+about:
+  template: solana
+format: html
+---
+
+Level Six prodigies at Foxfire are represented by a Yeti mascot. The curriculum is intended to encourage prodigies to endeavor to become earnest and fearless. Level Six classes are located in the Diamond Wing, and the uniform is white. 

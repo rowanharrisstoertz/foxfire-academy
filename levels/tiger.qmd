@@ -1,0 +1,9 @@
+---
+title: Level Five
+image: ../images/tiger.webp
+about:
+  template: solana
+format: html
+---
+
+Level Five prodigies at Foxfire are represented by a Saber-Tooth Tiger mascot. The curriculum is intended to encourage prodigies to endeavor to become bold and calculating. Level Five classes are located in the Ruby Wing, and the uniform is red. 

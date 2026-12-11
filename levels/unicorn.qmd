@@ -1,0 +1,9 @@
+---
+title: Level Eight
+image: ../images/foxfire-crest.jpg
+about:
+  template: solana
+format: html
+---
+
+Level Eight prodigies at Foxfire are represented by a Unicorn mascot. As the second of the Elite levels at Foxfire, Level Seven is open only to those who have completed Level Seven. The curriculum is intended to encourage prodigies to endeavor to become noble and gentle, and serves as a stepping-stone into the Nobility. Level Eight classes are located in the Silver Tower of the Elite Towers, and the uniform is silver.  

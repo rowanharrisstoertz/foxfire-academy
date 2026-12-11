@@ -1,0 +1,9 @@
+---
+title: Level Seven
+image: ../images/foxfire-crest.jpg
+about:
+  template: solana
+format: html
+---
+
+Level Seven prodigies at Foxfire are represented by a Flaredon mascot. As the first of the Elite levels at Foxfire, Level Seven is open only to those who have completed the first six levels of Foxfire and manifested an ability. The curriculum is intended to encourage prodigies to endeavor to become resolute and enduring, and serves as a first stepping-stone into the Nobility. Level Seven classes are located in the Gold Tower of the Elite Towers, and the uniform is gold.  

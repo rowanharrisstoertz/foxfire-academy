@@ -1,0 +1,9 @@
+---
+title: Level One
+image: ../images/gremlin.webp
+about:
+  template: solana
+format: html
+---
+
+Level One prodigies at Foxfire are represented by a Gremlin mascot. The curriculum is intended to encourage prodigies to endeavor to become curious and capable. Level One classes are located in the Onyx Wing, and the uniform is black. 

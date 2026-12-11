@@ -1,0 +1,9 @@
+---
+title: Level Three
+image: ../images/mastodon.webp
+about:
+  template: solana
+format: html
+---
+
+Level Three prodigies at Foxfire are represented by a Mastodon mascot. The curriculum is intended to encourage prodigies to endeavor to become clever and cooperative. Level Three classes are located in the Amber Wing, and the uniform is dark orange. 
