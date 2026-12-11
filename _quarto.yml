@@ -20,7 +20,7 @@ website:
     title: "Courses"
     style: "docked"
     background: light
-  collapse-level: 2
+    collapse-level: 2
       contents: 
         - courses/alchemy.qmd
         - courses/elementalism.qmd
